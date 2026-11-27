@@ -115,3 +115,27 @@ The practical focuses on the implementation of Kruskal’s Algorithm to find the
 Conclusion:
 
 Thus Kruskal’s Algorithm was successfully implemented and executed to obtain the Minimum Spanning Tree of the given weighted graph. The algorithm selects the edges with the lowest weights while ensuring that no cycle is formed.The practical helped in understanding greedy algorithms, weighted graphs, Minimum Spanning Trees, edge sorting, and cycle detection using Union-Find. Kruskal’s Algorithm is useful in applications such as network design, communication networks, road networks, and connecting systems at minimum cost.
+
+
+
+# practical11
+
+summary:
+
+The Floyd–Warshall algorithm is used to find the shortest distances between all pairs of vertices in a weighted graph. It uses the dynamic programming technique to calculate the minimum distance by considering each vertex as an intermediate vertex. It efficiently updates the distance matrix to obtain the shortest paths.The algorithm considers every vertex as an intermediate vertex and checks whether travelling through that vertex provides a shorter path. If a shorter path is found, the distance matrix is updated with the new minimum distance. It can handle both positive and negative edge weights, provided the graph does not contain a negative-weight cycle.The algorithm is useful in network routing, transportation systems, communication networks, and solving shortest-path problems.
+
+conclusion:
+
+Thus, the Floyd–Warshall algorithm was successfully implemented using Python. The program takes the adjacency matrix of a weighted graph as input and calculates the shortest distances between all pairs of vertices.Through this practical, we understood the working of dynamic programming and how intermediate vertices are used to find optimal paths. We also learned how to represent graphs using adjacency matrices and update distance values efficiently.The algorithm has a time complexity of O(V³) and a space complexity of O(V²). Hence, Floyd–Warshall is suitable for finding shortest paths between all pairs of vertices, especially in small and medium-sized graphs.
+
+
+
+#practical12
+
+summary:
+
+The Travelling Salesman Problem (TSP) is a well-known optimization problem in computer science. The main objective is to find the shortest possible route for a salesman who needs to visit a given set of cities exactly once and return to the starting city.In this practical, the problem is solved using the brute-force approach. The program takes the number of cities and their travelling costs as input in the form of a cost matrix. It generates all possible routes by keeping the starting city fixed and calculates the total travelling cost of each route.After checking all possible routes, the program compares their costs and selects the route with the minimum total travelling cost. This approach guarantees an optimal solution but requires more computation when the number of cities increases.
+
+conclusion:
+
+Thus, the Travelling Salesman Problem was successfully implemented using Python with the help of the brute-force technique. The program generates different possible routes, calculates the total travelling cost for each route, and identifies the shortest route that visits every city exactly once before returning to the starting city.Through this practical, we understood the concept of combinatorial optimization and learned how to solve a routing problem by evaluating different possible solutions. We also understood the importance of cost matrices in representing distances between cities.The brute-force approach has a time complexity of O(n!), which makes it suitable for a small number of cities but inefficient for large datasets because the number of possible routes increases rapidly.
