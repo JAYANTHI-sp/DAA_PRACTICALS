@@ -57,6 +57,16 @@ The factorial program was successfully implemented using iterative and recursive
 
 
 
+# practical5
+
+SUMMARY:
+
+The 0/1 Knapsack Problem is an important optimization problem that is solved using the Dynamic Programming technique. The main objective of this problem is to select a set of items with given weights and values in such a way that the total value is maximized without exceeding the maximum capacity of the knapsack.The algorithm checks two possibilities for every item: including the item in the knapsack or excluding it. If the weight of an item is greater than the remaining capacity, that item cannot be selected. Otherwise, the algorithm compares the value obtained by including the item with the value obtained by excluding it and stores the maximum of these two values.
+
+CONCLUSION:
+
+Thus, the 0/1 Knapsack Problem was successfully implemented using Python with the help of the Dynamic Programming technique. The program takes the weights and values of different items along with the maximum capacity of the knapsack as input and calculates the maximum achievable profit without exceeding the given capacity.Through this practical, we learned how to apply Dynamic Programming to solve optimization problems by dividing a complex problem into smaller subproblems and storing their results in a table. We also understood how to make decisions between including and excluding an item to obtain the optimal solution.
+
 # Practical7
 
 SUMMARY:
